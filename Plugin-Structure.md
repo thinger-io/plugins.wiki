@@ -1,9 +1,7 @@
-# Plugin Structure
-
-In this monorepo, each plugin has its own folder with the name of its id, which contains all neccesary files to publish new plugins to [[thinger.io|https://thinger.io]].
+In this monorepo, each plugin has its own folder with the name of its id, which contains all neccesary files to publish new plugins to [[Thinger.io|https://thinger.io]] Platform.
 
 ## Neccesary files
-Currently, there are three necessary files to be included for each plugin.
+Each plugins must contain at least the following files:
 - [[Plugin file|plugin-file]]
 - [[Readme|readme]]
 - [[Changelog|changelog]]
@@ -11,7 +9,7 @@ Currently, there are three necessary files to be included for each plugin.
 In each one of the above links you'll find more information regarding the type, standard and content of each file.
 
 ## Optional files
-The optional files are subject to the way in which the plugin is built, deployed and launched. As there are multiple options, for each plugin the files might even be new for the plugin being developed.
+The optional files are subject to the way in which the plugin is built, deployed and launched. Therefore, this sections contains just some examples that the plugins may include.
 
 Some of the optional files could be:
 - [[Dockerfiles|dockerfiles]]
