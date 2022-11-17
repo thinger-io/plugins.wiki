@@ -9,4 +9,9 @@
 1. [[Configuration files|configuration-files]]
 1. [[Images|images]]
 
-## [[Development|Development]]
+## [[Writing a Plugin|Writing-a-Plugin]]
+1. [[Integrating services|Integrating-Services]]
+1. [[Developing custom plugins|Developing-Custom-Plugins]]
+1. [[Off-the-shelf hardware integration|Off-the-shelf-Hardware-Integration]]
+1. [[Deploying local plugins|Deploying-Local-Plugins]]
+

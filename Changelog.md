@@ -12,4 +12,4 @@ Meaning, we download version 3.10.5 of jupyter/minimal image and have applied tw
 
 Our own developed plugins, would be versioned by semver standard[^sermver], so their integration will follow the same rules above described.
 
-[^semver]: [[https://semver.org/|https://semver.org/]
+[^semver]: [[https://semver.org/|https://semver.org/]]
