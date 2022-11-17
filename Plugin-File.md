@@ -1,6 +1,6 @@
 This is the main file for every plugin, as it contains all neccesary metadata for its deployment.
 
-The files name is `plugin.json` and follows the `package.json` standard for NPM packages[^package-standard] with additional elements neccesary to describe the build and deployment of the plugins withing the Thinger.io Platform.
+The files name is `plugin.json` and follows the `package.json` standard for NPM packages[^package-standard] with additional elements neccesary to describe the build and deployment of the plugins within the Thinger.io Platform.
 
 ## Required content
 
@@ -180,7 +180,8 @@ This first example, proxies from the Thinger.io frontend to the [[Node-RED Plugi
     "main" : {
       "proxy_to" : {
         "plugin" : "node-red",
-        "port" : 1880
+        "port" : 1880,
+        "rewrite_base_path": true
       }
     }
   }

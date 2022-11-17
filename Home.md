@@ -6,10 +6,13 @@ The core of Thinger.io IoT Platform is designed to be lean and lightweight, to m
 
 For more information regarding the Plugins Marketplace check out our [[plugin documentation|https://docs.thinger.io/plugins]].
 
+Before developing a plugin, it may be useful to familiarize with the infrastructure built by Thinger.io to work with additional services under the [[Plugins System Infrastructure|Plugin-System-Infrastructure]] section.
+
 ## Repository content
 This repository contains all available integrations for Thinger.io Marketplace.
 
 The wiki documents the file structure of the plugins as well as how to development and how to contribute to this repo so all the community can benefit from everyone's participation.
+
 Check out the following sections:
 - [[Plugin Structure|plugin-structure]]
 - [[Writing a Plugin|Writing-a-Plugin]]

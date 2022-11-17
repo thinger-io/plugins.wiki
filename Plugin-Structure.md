@@ -1,6 +1,6 @@
 In this monorepo, each plugin has its own folder with the name of its id, which contains all neccesary files to publish new plugins to [[Thinger.io|https://thinger.io]] Platform.
 
-## Neccesary files
+## Necessary files
 Each plugins must contain at least the following files:
 - [[Plugin file|plugin-file]]
 - [[Readme|readme]]
