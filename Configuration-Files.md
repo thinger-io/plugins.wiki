@@ -1,6 +1,6 @@
 In order for a plugin to work, additional configuration may be neccesary, to describe for example, the user id to use in the environment, the base url or any other setting specific to the plugin.
 
-The way to add plugin specific configuration is to create a directory, with any name, inside the [[Plugin Structure|Plugin-Structure]], containing the files that are to be used by the plugin. Then in the [[Plugin File|Plugin-File]], declare the volume to mount and the path to mount it to. More information under the [[deployment description|/Plugin-File#deployment-description]] of the Plugin File.
+The way to add plugin specific configuration is to create a directory, with any name, inside the [[Plugin Structure|Plugin-Structure]], containing the files that are to be used by the plugin. Then in the [[Plugin File|Plugin-File]], declare the volume to mount and the path to mount it to. More information under the [[deployment description|Plugin-File#deployment-description]] of the Plugin File.
 
 If after developing a Plugin the GUI it is not shown it may be due to additional configuration in the integrated service.
 
