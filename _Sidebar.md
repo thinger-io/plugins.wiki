@@ -1,5 +1,7 @@
 
-## [[Plugins System Infrastructure||Plugins-System-Infrastructure]]
+## [[Home|Home]]
+
+## [[Plugins System Infrastructure|Plugins-System-Infrastructure]]
 
 ## [[Plugin Structure|Plugin-Structure]]
 1. [[Plugin file|plugin-file]]

@@ -14,6 +14,5 @@ The optional files are subject to the way in which the plugin is built, deployed
 Some of the optional files could be:
 - [[Dockerfiles|dockerfiles]]
 - [[Configuration files|configuration-files]]
-- [[Images|images]]
 
 Of course, every plugin is different, so the optional files are not limited to the above types, and anything may be added as long as it it neccesary and is handled by either the build, deployment or execution of the plugin.
