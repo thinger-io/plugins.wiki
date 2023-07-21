@@ -1,8 +1,7 @@
-The `README.md` file servers two purposes:
+The `README.md` file servers three purposes:
 
 - See the description while navigating GitHub plugins
 - See the description inside the Thinger.io Marketplace
+- See the description in the official [Thinger.io Docs](https://docs.thinger.io/plugins)
 
-Therefore, and to enrich both of this locations, the file must be present.
-
-The file should contain a description of the plugin, a minimal image or logo for third-party integrations, a description of its features and a section of screenshots with at least one image. Given this basis, the file may contain any additional information that is helpful to the users.
+Therefore, and to enrich these locations, the file must be present and be as verbose as possible, including images and any necessary resource.
